@@ -1,8 +1,8 @@
-altair>=5.0
-seaborn
-numpy
-matplotlib
-scikit-learn
-git+https://github.com/NREL/GEOPHIRES-X.git#egg=geophires-x
-streamlit
-requests
+# The workflow's own Python dependencies. The build installs perd-worker
+# itself, so it is not listed here. The list of the original is in
+# docs/UPSTREAM_requirements.txt.
+numpy==2.4.1
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.10.0
+pydantic==2.14.4

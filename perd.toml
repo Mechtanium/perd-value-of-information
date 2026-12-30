@@ -1,0 +1,17 @@
+# PERD's build and Store settings for this workflow.
+# Guide: https://perd.app/docs/workflows/publishing/#compute-class-perdtoml
+
+[compute]
+# small is 2 vCPU and 8 GiB. The method is a grid search of kernel density
+# classifiers with scikit-learn and needs no GPU. Measured on the session
+# machine, analyze takes 20 s on the INGENIOUS example of 4,463 sites, 2 s on
+# Walker Lane and 0.5 s on the synthetic oil prospects, with a peak of 225 MB
+# for the whole Python process. seed_study takes the same time per seed.
+class = "small"
+
+[workflow]
+summary = "Value of information for a decision to drill or walk away: prior value, perfect information and the value of one imperfect data attribute from kernel density likelihoods at known sites, with a held-out check against a Gaussian benchmark."
+tags = ["oil-and-gas", "geothermal", "exploration", "value-of-information", "decision-analysis", "bayesian", "uncertainty"]
+category = "Exploration"
+license = "BSD-3-Clause"
+homepage = "https://github.com/Mechtanium/perd-value-of-information"
